@@ -1,0 +1,12 @@
+import React from 'react'
+
+const Child = ({count,setCount}) => {
+  return (
+    <div>
+      <h2>{count} in child</h2>
+      <button onClick={()=>setCount(count+1)}>Update from child</button>
+    </div>
+  )
+}
+
+export default Child
